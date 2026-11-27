@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <actionName>run</actionName>
+    <packagings><packaging>jar</packaging></packagings>
+    <goals><goal>compile</goal><goal>exec:java</goal></goals>
+  </action>
+</actions>
